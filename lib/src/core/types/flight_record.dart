@@ -1,0 +1,21 @@
+/// Reys ma'lumotlari uchun record turi (model klass emas).
+typedef FlightRecord = ({
+  String chip,
+  String title,
+  String subtitle,
+  String date,
+  String price,
+  String flightNo,
+  String aircraft,
+  String fromCode,
+  String fromCity,
+  String depTime,
+  String toCode,
+  String toCity,
+  String arrTime,
+  String airline,
+  String baggage,
+  String terminal,
+  String dateLong,
+  String imageUrl,
+});
